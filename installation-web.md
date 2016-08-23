@@ -110,4 +110,4 @@
 
 * redémarrer le tout
 
-> service nginx restart
+> `service nginx restart`
