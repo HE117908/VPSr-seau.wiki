@@ -24,14 +24,14 @@
 
 * www
 
-<html>
-<head>
-        <title>Welcome</title>
-</head>
-<body>
-                <center>Bienvenue sur le site de www.wt11.ephec-te.be</center>
-</body>
-</html>
+`<html>`<br>
+`<head>`<br>
+        `<title>Welcome</title>`<br>
+`</head>`<br>
+`<body>`<br>
+                `<center>Bienvenue sur le site de www.wt11.ephec-te.be</center>`<br>
+`</body>`<br>
+`</html>`<br>
 
 * b2b
 
