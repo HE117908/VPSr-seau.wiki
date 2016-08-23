@@ -20,7 +20,9 @@
 
 
 
-* modification de la page de base :
+* modification de la page de base pour chaque site:
+* www
+
 <html>
 <head>
         <title>Welcome</title>
@@ -30,30 +32,31 @@
 </body>
 </html>
 
+* b2b
 
-- exemple de page:
 <html>
 <head>
-<title>Welcome to wt11</title>
+        <title>Welcome</title>
 </head>
 <body>
-<h1>Success! woodytoys is working!</h1>
-<p> (b2b) </p>
+                <center>Bienvenue sur le site de b2b.wt11.ephec-te.be</center>
 </body>
 </html>
 
- # mkdir /var/www/intranet.ephec-ti.be/public_html  
- # nano  /var/www/intranet.ephec-ti.be/public_html/index.html  
-- exemple de page:
+
+* intranet
+
 <html>
 <head>
-<title>Welcome to wt11</title>
+        <title>Welcome</title>
 </head>
 <body>
-<h1>Success! woodytoys is working!</h1>
-<p> (intranet) </p>
+                <center>Bienvenue sur le site de instranet.wt11.ephec-te.be</center>
 </body>
 </html>
+
+
+
 
 copier 000-default.conf et modifier les lignes indiqués (nano)
  # cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/www.wt11.ephec-ti.be.conf
