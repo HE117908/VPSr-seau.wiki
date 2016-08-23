@@ -1,31 +1,36 @@
-Nginx :
+# Nginx :
 
-installer nginx
-# apt-get install nginx
+* installer nginx
 
-créer les dossiers et y placer les pages web
- # mkdir /usr/share/nginx/www
- # mkdir /usr/share/nginx/b2b
- # mkdir /usr/share/nginx/intranet
- # cp /usr/share/nginx/html/index.html /usr/share/nginx/www/index.html
- # cp /usr/share/nginx/html/index.html /usr/share/nginx/b2b/index.html
- # cp /usr/share/nginx/html/index.html /usr/share/nginx/instranet/index.html
+> `apt-get install nginx`
+
+* créer les dossiers et y placer les pages web
+
+> `mkdir /usr/share/nginx/www`
+
+> `mkdir /usr/share/nginx/b2b`
+
+> `mkdir /usr/share/nginx/intranet`
+
+> `cp /usr/share/nginx/html/index.html /usr/share/nginx/www/index.html`
+
+> `cp /usr/share/nginx/html/index.html /usr/share/nginx/b2b/index.html`
+
+> `cp /usr/share/nginx/html/index.html /usr/share/nginx/instranet/index.html`
 
 
 
-- exemple de page:
+* modification de la page de base :
 <html>
 <head>
-<title>Welcome to wt11</title>
+        <title>Welcome</title>
 </head>
 <body>
-<h1>Success! woodytoys is working!</h1>
-<p> (www) </p>
+                <center>Bienvenue sur le site de www.wt11.ephec-te.be</center>
 </body>
 </html>
 
- # mkdir /var/www/b2b.ephec-ti.be/public_html  
- # nano  /var/www/b2b.ephec-ti.be/public_html/index.html  
+
 - exemple de page:
 <html>
 <head>
