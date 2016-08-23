@@ -58,7 +58,30 @@
 
 
 
-copier 000-default.conf et modifier les lignes indiqués (nano)
+* copier default.conf un fois pour chaque site et 
+> `cp /etc/nginx/conf.d/default.conf /etc/nginx/conf.d/www.wt11.ephec-ti.be.conf`
+
+> `cp /etc/nginx/conf.d/default.conf /etc/nginx/conf.d/b2b.wt11.ephec-ti.be.conf`
+
+> `cp /etc/nginx/conf.d/default.conf /etc/nginx/conf.d/intranet.wt11.ephec-ti.be.conf`
+
+
+* modifier les lignes pour www.wt11.ephec-ti.be.conf
+
+ listen       80;
+    server_name  .wt11.ephec-ti.be;
+
+    #charset koi8-r;
+    #access_log  /var/log/nginx/log/host.access.log  main;
+
+    location / {
+        root   /usr/share/nginx/www;
+        index  index.html index.htm;
+    }
+
+
+
+
  # cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/www.wt11.ephec-ti.be.conf
 ServerAdmin admin@wt11.ephec-ti.be
 DocumentRoot /var/www/www.wt11.ephec-ti.be/public_html
