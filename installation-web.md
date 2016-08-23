@@ -21,6 +21,7 @@
 
 
 * modification de la page de base pour chaque site:
+
 * www
 
 <html>
@@ -80,29 +81,33 @@
     }
 
 
+* modifier les lignes pour b2b.wt11.ephec-ti.be.conf
+
+ listen       80;
+    server_name  .wt11.ephec-ti.be;
+
+    #charset koi8-r;
+    #access_log  /var/log/nginx/log/host.access.log  main;
+
+    location / {
+        root   /usr/share/nginx/b2b;
+        index  index.html index.htm;
+    }
 
 
- # cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/www.wt11.ephec-ti.be.conf
-ServerAdmin admin@wt11.ephec-ti.be
-DocumentRoot /var/www/www.wt11.ephec-ti.be/public_html
-ServerName wt11.ephec-ti.be
-ServerAlias www.wt11.ephec-ti.be
+* modifier les lignes pour intranet.wt11.ephec-ti.be.conf
 
- # cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/b2b.wt11.ephec-ti.be.conf
-ServerAdmin admin@wt11.ephec-ti.be
-DocumentRoot /var/www/b2b.wt11.ephec-ti.be/public_html
-ServerName wt11.ephec-ti.be
-ServerAlias b2b.wt11.ephec-ti.be
+ listen       80;
+    server_name  .wt11.ephec-ti.be;
 
- # cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/intranet.wt11.ephec-ti.be.conf
-ServerAdmin admin@wt11.ephec-ti.be
-DocumentRoot /var/www/intranet.wt11.ephec-ti.be/public_html
-ServerName wt11.ephec-ti.be
-ServerAlias intranet.wt11.ephec-ti.be
+    #charset koi8-r;
+    #access_log  /var/log/nginx/log/host.access.log  main;
 
-accorder les nouveaux hostfiles virtuelles
- # a2ensite www.wt11.ephec-ti.be.conf
- # a2ensite b2b.wt11.ephec-ti.be.conf
- # a2ensite intranet.wt11.ephec-ti.be.conf
-redémarrer le tout
- # service apache2 restart
+    location / {
+        root   /usr/share/nginx/intranet;
+        index  index.html index.htm;
+    }
+
+* redémarrer le tout
+
+> service nginx restart
